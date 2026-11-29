@@ -1,0 +1,35 @@
+2026-11-30 00:40:44 | INFO     | career_assistant.repositories.db | Applying schema v1
+2026-11-30 00:40:44 | INFO     | career_assistant.repositories.db | Applying schema v2 (источники вакансий)
+2026-11-30 00:40:44 | INFO     | career_assistant.repositories.db | DB schema ready (v5) at data/career_bot.db
+2026-11-30 00:40:44 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-11-30 00:40:44 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-11-30 00:40:44 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-11-30 00:40:44 | INFO     | apscheduler.scheduler | Added job "notify_due_subscriptions" to job store "default"
+2026-11-30 00:40:44 | INFO     | apscheduler.scheduler | Added job "maintenance" to job store "default"
+2026-11-30 00:40:44 | INFO     | apscheduler.scheduler | Added job "AuditMiddleware.prune" to job store "default"
+2026-11-30 00:40:44 | INFO     | apscheduler.scheduler | Scheduler started
+2026-11-30 00:40:45 | INFO     | career_assistant | Бот запущен. Источники: hh, remoteok
+2026-11-30 00:40:45 | INFO     | aiogram.dispatcher | Start polling
+2026-11-30 00:40:45 | INFO     | aiogram.dispatcher | Run polling for bot @careerass_bot id=8006904977 - 'Career Assistant'
+2026-11-30 00:40:49 | INFO     | aiogram.event | Update id=135760840 is handled. Duration 304 ms by bot id=8006904977
+2026-11-30 00:41:18 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-11-30 00:41:18 | WARNING  | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8006904977)
+2026-11-30 00:41:19 | INFO     | aiogram.dispatcher | Connection established (tryings = 1, bot id = 8006904977)
+2026-11-30 00:41:20 | INFO     | aiogram.event | Update id=135760843 is handled. Duration 290 ms by bot id=8006904977
+2026-11-30 00:41:20 | INFO     | aiogram.event | Update id=135760842 is handled. Duration 327 ms by bot id=8006904977
+2026-11-30 00:41:20 | INFO     | aiogram.event | Update id=135760841 is handled. Duration 356 ms by bot id=8006904977
+2026-11-30 00:41:25 | INFO     | aiogram.event | Update id=135760844 is handled. Duration 154 ms by bot id=8006904977
+2026-11-30 00:41:27 | INFO     | aiogram.event | Update id=135760845 is handled. Duration 93 ms by bot id=8006904977
+2026-11-30 00:41:28 | INFO     | aiogram.event | Update id=135760846 is handled. Duration 97 ms by bot id=8006904977
+2026-11-30 00:41:32 | INFO     | aiogram.event | Update id=135760847 is handled. Duration 261 ms by bot id=8006904977
+2026-11-30 00:41:37 | INFO     | aiogram.event | Update id=135760848 is handled. Duration 106 ms by bot id=8006904977
+2026-11-30 00:41:42 | INFO     | aiogram.event | Update id=135760849 is handled. Duration 102 ms by bot id=8006904977
+2026-11-30 00:41:48 | INFO     | aiogram.event | Update id=135760850 is handled. Duration 2386 ms by bot id=8006904977
+2026-11-30 00:41:55 | INFO     | aiogram.event | Update id=135760851 is handled. Duration 1290 ms by bot id=8006904977
+2026-11-30 00:42:01 | INFO     | aiogram.event | Update id=135760852 is handled. Duration 1385 ms by bot id=8006904977
+2026-11-30 00:42:07 | INFO     | aiogram.event | Update id=135760853 is handled. Duration 177 ms by bot id=8006904977
+2026-11-30 00:42:10 | INFO     | aiogram.event | Update id=135760854 is handled. Duration 215 ms by bot id=8006904977
+2026-11-30 00:42:17 | INFO     | aiogram.event | Update id=135760855 is handled. Duration 98 ms by bot id=8006904977
+2026-11-30 00:42:19 | INFO     | aiogram.event | Update id=135760856 is handled. Duration 202 ms by bot id=8006904977
+2026-11-30 00:42:21 | INFO     | aiogram.event | Update id=135760857 is handled. Duration 163 ms by bot id=8006904977
+2026-11-30 00:42:23 | INFO     | aiogram.event | Update id=135760858 is handled. Duration 96 ms by bot id=8006904977

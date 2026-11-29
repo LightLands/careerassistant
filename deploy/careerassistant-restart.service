@@ -1,0 +1,6 @@
+[Unit]
+Description=Restart Career Assistant
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/systemctl --user try-restart careerassistant.service

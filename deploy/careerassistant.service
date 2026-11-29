@@ -1,0 +1,14 @@
+[Unit]
+Description=Career Assistant Telegram bot
+StartLimitIntervalSec=0
+
+[Service]
+WorkingDirectory=%h/careerassistant
+ExecStart=%h/careerassistant/.venv/bin/python -u %h/careerassistant/run.py
+Restart=always
+RestartSec=5s
+TimeoutStopSec=30s
+UMask=0077
+
+[Install]
+WantedBy=default.target
